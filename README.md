@@ -14,6 +14,8 @@
 <p align="center">
   <a href="https://osmanemregungorr.github.io">Portfolio</a>
   &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/osmanemregungorr/">LinkedIn</a>
+  &nbsp;·&nbsp;
   <a href="mailto:osmanemregungor.contact@gmail.com">Contact</a>
 </p>
 
@@ -31,36 +33,35 @@ My goal is to develop reliable technology by combining practical electronics exp
 
 ## Selected Projects
 
-### Smart Plant Isolation Cabinet
+### [Smart Plant Isolation Cabinet](https://github.com/osmanemregungorr/smart-plant-isolation-cabinet)
 
-An IoT-enabled environmental monitoring and control system developed as a mechatronics graduation project. My primary responsibility was firmware development, including sensor integration, automated control and remote monitoring.
+An IoT-enabled environmental monitoring and control system developed as a mechatronics graduation project.
 
-`ESP32` `C++` `Blynk` `IoT`
+My primary responsibility was firmware development, including sensor integration, automated environmental control and remote monitoring.
 
-### Environmental Monitoring System
+`ESP32` `C++` `Blynk` `IoT` `Sensor Integration`
 
-A sensor-based embedded prototype designed to collect and display environmental data.
+[Explore Repository](https://github.com/osmanemregungorr/smart-plant-isolation-cabinet)
 
-`Microcontrollers` `Sensors` `Embedded Systems`
+### [RFID Inventory Management System](https://github.com/osmanemregungorr/rfid-inventory-management-system)
 
-### Distance Measurement System
+An Arduino-based inventory management terminal developed during my internship at Dokuz Eylül University.
 
-An embedded prototype focused on ultrasonic distance measurement and real-time feedback.
+The system features RFID-based identification, administrator authentication, persistent EEPROM storage, stock management and a finite state machine architecture.
 
-`Arduino` `Ultrasonic Sensing`
+`Arduino` `C++` `RFID` `EEPROM` `FSM` `SPI` `I2C`
 
-### Embedded Learning Systems
+[Explore Repository](https://github.com/osmanemregungorr/rfid-inventory-management-system)
 
-Educational electronics prototypes developed to demonstrate microcontroller programming and sensor integration.
-
-`Electronics` `Embedded Programming`
+---
 
 ## Technical Background
 
 | Area | Technologies & Experience |
 | :--- | :--- |
-| Embedded Platforms | ESP32, Arduino, STM32 |
+| Embedded Platforms | ESP32, Arduino, STM32, Raspberry Pi |
 | Programming | C, C++, MicroPython |
+| Communication Interfaces | SPI, I2C, Wi-Fi |
 | Electronics | SMD and THT soldering, PCB assembly, component rework, troubleshooting |
 | Development Tools | VS Code, Arduino IDE, PlatformIO, Keil µVision |
 | Engineering Tools | Proteus, SolidWorks |
@@ -74,6 +75,7 @@ Educational electronics prototypes developed to demonstrate microcontroller prog
 - Developed embedded system prototypes.
 - Selected electronic components and designed circuits.
 - Implemented, tested and debugged firmware.
+- Integrated sensors and communication interfaces.
 - Prepared technical documentation and project reports.
 
 ### Akord Elektronik
@@ -95,9 +97,20 @@ Academic background in electronics, programming, industrial automation, mechanic
 ## Current Focus
 
 - Strengthening embedded C/C++ programming skills.
-- Developing more structured and maintainable firmware.
+- Developing structured and maintainable firmware.
 - Improving Linux, Git and software development workflows.
-- Exploring robotics, IoT and computer vision.
+- Exploring real-time embedded systems.
+- Building technically challenging engineering projects.
+- Exploring robotics, automotive technology and computer vision.
+
+## Career Interests
+
+- Embedded Systems & Embedded Software
+- Electronics & Hardware Development
+- Robotics & Industrial Automation
+- Internet of Things
+- Automotive Technologies
+- Artificial Intelligence & Computer Vision
 
 ---
 
@@ -106,3 +119,11 @@ Academic background in electronics, programming, industrial automation, mechanic
 **Email:** [osmanemregungor.contact@gmail.com](mailto:osmanemregungor.contact@gmail.com)
 
 **Portfolio:** [osmanemregungorr.github.io](https://osmanemregungorr.github.io)
+
+**LinkedIn:** [linkedin.com/in/osmanemregungorr](https://www.linkedin.com/in/osmanemregungorr/)
+
+---
+
+<p align="center">
+  <sub>Designed to evolve alongside my technical skills, projects and professional development.</sub>
+</p>
